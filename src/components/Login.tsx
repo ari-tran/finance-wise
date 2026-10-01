@@ -47,7 +47,7 @@ function Login({ onLogin }: LoginProps) {
             <label>Name</label>
             <input
               type="text"
-              placeholder="Arianna"
+              // placeholder="Name"
               value={name}
               onChange={(e) => setName(e.target.value)}
               required
@@ -59,7 +59,7 @@ function Login({ onLogin }: LoginProps) {
           <label>Email</label>
           <input
             type="email"
-            placeholder="you@ufl.edu"
+            placeholder="email@ufl.edu"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             required

@@ -1,16 +1,9 @@
-# Week 3 - Part 2: Your first FastAPI app
-# Start it with:  uvicorn main:app --reload
-# Then open:      http://localhost:8000/docs
-
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 import hashlib
 
 app = FastAPI()
-
-# Let the React app talk to this server
-# (works for localhost or 127.0.0.1, on any port)
 app.add_middleware(
     CORSMiddleware,
     allow_origin_regex=r"http://(localhost|127\.0\.0\.1):\d+",
@@ -19,24 +12,20 @@ app.add_middleware(
 )
 
 
-# Step 1: The simplest route. Open http://localhost:8000/
 @app.get("/")
 def home():
     return {"message": "Hello from my Financial Decision Assistant!"}
 
-
-# Step 2: A route with a value in the URL.
-# Try: http://localhost:8000/hello/Arianna
 @app.get("/hello/{name}")
 def say_hello(name: str):
     return {"message": f"Hello, {name}!"}
 
 
-# Step 3: Receive data (a POST request).
 # BaseModel describes what data we expect.
 class Purchase(BaseModel):
     item_name: str
     price: float
+    category: str
     savings: float
 
 
@@ -45,17 +34,17 @@ def check_purchase(purchase: Purchase):
     if purchase.price <= purchase.savings:
         answer = "You can afford this."
     else:
-        answer = "You need to save more first."
+        still_need = purchase.price - purchase.savings
+        answer = f"You need to save ${still_need:,.2f} more first."
 
     return {
         "item": purchase.item_name,
+        "category": purchase.category, 
         "answer": answer,
     }
 
 
-# Step 4: Sign up and log in.
-# Users are saved in this dictionary for now, so they are gone
-# when the server restarts. TODO: move to PostgreSQL in weeks 5-6.
+#sign up and login
 users = {}
 
 
@@ -94,3 +83,16 @@ def login(data: LoginData):
         raise HTTPException(status_code=401, detail="Wrong email or password")
 
     return {"message": "Logged in", "name": user["name"]}
+
+@app.get("/dashboard")
+def dashboard():
+    return {
+        "savings": 4200,
+        "monthly_spending": 1730,
+        "transactions": [
+            {"place": "Publix", "amount": 74.21},
+            {"place": "Uber", "amount": 18.42},
+            {"place": "Amazon", "amount": 42.99},
+            {"place": "Chipotle", "amount": 13.50},
+        ],
+    }
