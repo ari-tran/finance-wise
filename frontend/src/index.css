@@ -1,0 +1,53 @@
+/* Base styles: colors, fonts, and resets used on every page. */
+:root {
+  /* Neutrals */
+  --bg: #faf6f3;          /* warm cream page background */
+  --surface: #ffffff;     /* cards and panels */
+  --ink: #2e2629;         /* main text */
+  --muted: #8a7e82;       /* small grey text */
+  --line: #eee4df;        /* borders */
+
+  /* Pink accent */
+  --pink: #d4708f;
+  --pink-dark: #b9577a;
+  --pink-soft: #fbe9ef;
+
+  /* Result colors (soft, to match the pink) */
+  --green: #4f8a6b;
+  --green-soft: #e6f2ea;
+  --amber: #b9852f;
+  --amber-soft: #fbf0dc;
+  --red: #c0525c;
+  --red-soft: #f9e3e4;
+
+  --serif: "Fraunces", Georgia, serif;
+  --sans: "DM Sans", system-ui, "Segoe UI", sans-serif;
+
+  --radius: 16px;
+  --shadow: 0 1px 2px rgba(46, 38, 41, 0.04), 0 8px 24px rgba(46, 38, 41, 0.06);
+
+  color-scheme: light;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}

@@ -1,0 +1,518 @@
+{
+  "version": "2",
+  "roll_dates_forward": true,
+  "override_accounts": [
+    {
+      "type": "depository",
+      "subtype": "checking",
+      "starting_balance": 2140.0,
+      "currency": "USD",
+      "meta": {
+        "name": "Student Checking",
+        "mask": "4821"
+      },
+      "transactions": [
+        {
+          "date_transacted": "2026-09-02",
+          "date_posted": "2026-09-02",
+          "amount": 15.0,
+          "description": "PLANET FITNESS MEMBERSHIP",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-03",
+          "date_posted": "2026-09-03",
+          "amount": 820.0,
+          "description": "OAK HAMMOCK APARTMENTS RENT PAYMENT",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-08",
+          "date_posted": "2026-09-08",
+          "amount": 95.0,
+          "description": "GEICO AUTO INSURANCE",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-11",
+          "date_posted": "2026-09-11",
+          "amount": -1050.0,
+          "description": "GATOR TECH SOLUTIONS PAYROLL DIRECT DEPOSIT",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-12",
+          "date_posted": "2026-09-12",
+          "amount": 55.0,
+          "description": "T-MOBILE WIRELESS BILL",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-18",
+          "date_posted": "2026-09-18",
+          "amount": 72.4,
+          "description": "GAINESVILLE REGIONAL UTILITIES ELECTRIC",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-25",
+          "date_posted": "2026-09-25",
+          "amount": -1050.0,
+          "description": "GATOR TECH SOLUTIONS PAYROLL DIRECT DEPOSIT",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-25",
+          "date_posted": "2026-09-25",
+          "amount": 600.0,
+          "description": "PAYMENT TO CREDIT CARD THANK YOU",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-02",
+          "date_posted": "2026-10-02",
+          "amount": 15.0,
+          "description": "PLANET FITNESS MEMBERSHIP",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-03",
+          "date_posted": "2026-10-03",
+          "amount": 820.0,
+          "description": "OAK HAMMOCK APARTMENTS RENT PAYMENT",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-08",
+          "date_posted": "2026-10-08",
+          "amount": 95.0,
+          "description": "GEICO AUTO INSURANCE",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-09",
+          "date_posted": "2026-10-09",
+          "amount": -1050.0,
+          "description": "GATOR TECH SOLUTIONS PAYROLL DIRECT DEPOSIT",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-12",
+          "date_posted": "2026-10-12",
+          "amount": 55.0,
+          "description": "T-MOBILE WIRELESS BILL",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-18",
+          "date_posted": "2026-10-18",
+          "amount": 61.85,
+          "description": "GAINESVILLE REGIONAL UTILITIES ELECTRIC",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-23",
+          "date_posted": "2026-10-23",
+          "amount": -1050.0,
+          "description": "GATOR TECH SOLUTIONS PAYROLL DIRECT DEPOSIT",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-25",
+          "date_posted": "2026-10-25",
+          "amount": 600.0,
+          "description": "PAYMENT TO CREDIT CARD THANK YOU",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-02",
+          "date_posted": "2026-11-02",
+          "amount": 15.0,
+          "description": "PLANET FITNESS MEMBERSHIP",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-03",
+          "date_posted": "2026-11-03",
+          "amount": 820.0,
+          "description": "OAK HAMMOCK APARTMENTS RENT PAYMENT",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-06",
+          "date_posted": "2026-11-06",
+          "amount": -1050.0,
+          "description": "GATOR TECH SOLUTIONS PAYROLL DIRECT DEPOSIT",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-08",
+          "date_posted": "2026-11-08",
+          "amount": 95.0,
+          "description": "GEICO AUTO INSURANCE",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-12",
+          "date_posted": "2026-11-12",
+          "amount": 55.0,
+          "description": "T-MOBILE WIRELESS BILL",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-18",
+          "date_posted": "2026-11-18",
+          "amount": 58.3,
+          "description": "GAINESVILLE REGIONAL UTILITIES ELECTRIC",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-20",
+          "date_posted": "2026-11-20",
+          "amount": -1050.0,
+          "description": "GATOR TECH SOLUTIONS PAYROLL DIRECT DEPOSIT",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-25",
+          "date_posted": "2026-11-25",
+          "amount": 600.0,
+          "description": "PAYMENT TO CREDIT CARD THANK YOU",
+          "currency": "USD"
+        }
+      ]
+    },
+    {
+      "type": "depository",
+      "subtype": "savings",
+      "starting_balance": 4800.0,
+      "currency": "USD",
+      "meta": {
+        "name": "High Yield Savings",
+        "mask": "7730"
+      },
+      "transactions": []
+    },
+    {
+      "type": "credit",
+      "subtype": "credit card",
+      "starting_balance": 260.0,
+      "currency": "USD",
+      "meta": {
+        "name": "Student Rewards Card",
+        "mask": "1093",
+        "limit": 1500
+      },
+      "transactions": [
+        {
+          "date_transacted": "2026-09-05",
+          "date_posted": "2026-09-05",
+          "amount": 11.99,
+          "description": "SPOTIFY USA",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-06",
+          "date_posted": "2026-09-06",
+          "amount": 68.2,
+          "description": "PUBLIX SUPER MARKETS",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-07",
+          "date_posted": "2026-09-07",
+          "amount": 86.5,
+          "description": "UF BOOKSTORE TEXTBOOKS",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-10",
+          "date_posted": "2026-09-10",
+          "amount": 4.85,
+          "description": "DUNKIN",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-14",
+          "date_posted": "2026-09-14",
+          "amount": 54.75,
+          "description": "TRADER JOE'S",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-14",
+          "date_posted": "2026-09-14",
+          "amount": 2.99,
+          "description": "APPLE.COM/BILL ICLOUD",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-16",
+          "date_posted": "2026-09-16",
+          "amount": 45.0,
+          "description": "UF TRANSPORTATION PARKING DECAL",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-17",
+          "date_posted": "2026-09-17",
+          "amount": 41.1,
+          "description": "SHELL OIL",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-19",
+          "date_posted": "2026-09-19",
+          "amount": 13.85,
+          "description": "CHIPOTLE MEXICAN GRILL",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-20",
+          "date_posted": "2026-09-20",
+          "amount": 34.99,
+          "description": "BEST BUY",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-21",
+          "date_posted": "2026-09-21",
+          "amount": 15.49,
+          "description": "NETFLIX.COM",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-24",
+          "date_posted": "2026-09-24",
+          "amount": 22.0,
+          "description": "GREAT CLIPS HAIRCUT",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-27",
+          "date_posted": "2026-09-27",
+          "amount": 46.3,
+          "description": "TARGET",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-09-30",
+          "date_posted": "2026-09-30",
+          "amount": 27.4,
+          "description": "PETCO",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-03",
+          "date_posted": "2026-10-03",
+          "amount": 14.6,
+          "description": "CVS PHARMACY",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-04",
+          "date_posted": "2026-10-04",
+          "amount": 72.9,
+          "description": "PUBLIX SUPER MARKETS",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-05",
+          "date_posted": "2026-10-05",
+          "amount": 11.99,
+          "description": "SPOTIFY USA",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-08",
+          "date_posted": "2026-10-08",
+          "amount": 12.95,
+          "description": "BLAZE PIZZA",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-10",
+          "date_posted": "2026-10-10",
+          "amount": 6.45,
+          "description": "STARBUCKS",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-11",
+          "date_posted": "2026-10-11",
+          "amount": 40.0,
+          "description": "FLORIDA FOOTBALL TICKET",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-14",
+          "date_posted": "2026-10-14",
+          "amount": 2.99,
+          "description": "APPLE.COM/BILL ICLOUD",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-15",
+          "date_posted": "2026-10-15",
+          "amount": 38.6,
+          "description": "WAWA GAS",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-16",
+          "date_posted": "2026-10-16",
+          "amount": 38.5,
+          "description": "H&M",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-18",
+          "date_posted": "2026-10-18",
+          "amount": 14.2,
+          "description": "PANERA BREAD",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-21",
+          "date_posted": "2026-10-21",
+          "amount": 15.49,
+          "description": "NETFLIX.COM",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-22",
+          "date_posted": "2026-10-22",
+          "amount": 16.8,
+          "description": "LYFT RIDE",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-24",
+          "date_posted": "2026-10-24",
+          "amount": 59.15,
+          "description": "PUBLIX SUPER MARKETS",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-26",
+          "date_posted": "2026-10-26",
+          "amount": 19.95,
+          "description": "BARNES & NOBLE",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-10-30",
+          "date_posted": "2026-10-30",
+          "amount": 24.0,
+          "description": "AMC THEATRES",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-01",
+          "date_posted": "2026-11-01",
+          "amount": 5.1,
+          "description": "DUNKIN",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-02",
+          "date_posted": "2026-11-02",
+          "amount": 61.4,
+          "description": "TRADER JOE'S",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-05",
+          "date_posted": "2026-11-05",
+          "amount": 11.99,
+          "description": "SPOTIFY USA",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-07",
+          "date_posted": "2026-11-07",
+          "amount": 48.75,
+          "description": "IKEA",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-09",
+          "date_posted": "2026-11-09",
+          "amount": 44.25,
+          "description": "SHELL OIL",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-12",
+          "date_posted": "2026-11-12",
+          "amount": 26.0,
+          "description": "BATH & BODY WORKS",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-13",
+          "date_posted": "2026-11-13",
+          "amount": 11.75,
+          "description": "CHICK-FIL-A",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-14",
+          "date_posted": "2026-11-14",
+          "amount": 2.99,
+          "description": "APPLE.COM/BILL ICLOUD",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-15",
+          "date_posted": "2026-11-15",
+          "amount": 19.99,
+          "description": "STEAM GAMES",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-16",
+          "date_posted": "2026-11-16",
+          "amount": 66.8,
+          "description": "PUBLIX SUPER MARKETS",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-21",
+          "date_posted": "2026-11-21",
+          "amount": 15.49,
+          "description": "NETFLIX.COM",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-21",
+          "date_posted": "2026-11-21",
+          "amount": 14.25,
+          "description": "LYFT RIDE",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-22",
+          "date_posted": "2026-11-22",
+          "amount": 38.99,
+          "description": "AMAZON.COM",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-27",
+          "date_posted": "2026-11-27",
+          "amount": 59.99,
+          "description": "BEST BUY BLACK FRIDAY",
+          "currency": "USD"
+        },
+        {
+          "date_transacted": "2026-11-28",
+          "date_posted": "2026-11-28",
+          "amount": 5.95,
+          "description": "STARBUCKS",
+          "currency": "USD"
+        }
+      ]
+    }
+  ]
+}
